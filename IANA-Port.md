@@ -13,7 +13,7 @@ User ports are assigned by IANA and should not be used if not registered by IANA
 Many ports actually have known or not known unofficial uses, but registering a port number reduces the chance of conflict.
 
 ## IANA Port Number and Service Name registration
-The registration procedure for a port number registration is described in [RFC 6335](http://tools.ietf.org/html/rfc6335).
+The procedure for a port number registration is described in [RFC 6335](http://tools.ietf.org/html/rfc6335).
 
 One must send IANA a request using a web form and all requests are then reviewed by the IESG-designated Port Experts team for approval.
 
