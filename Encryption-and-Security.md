@@ -1,4 +1,4 @@
-# Encryption
+# Encryption and Security
 With SmallChat all PDUs are encrypted using SCEDA (SmallChat Encryption-Decryption Algorithm).
 
 SCEDA requires a 16 bytes long key and a randomly generated non necessarily secret initialization vector (those two data are also needed while decrypting).
