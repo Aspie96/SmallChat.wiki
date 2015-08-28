@@ -1,4 +1,3 @@
-# Encryption and Security
 With SmallChat all PDUs are encrypted using SCEDA (SmallChat Encryption-Decryption Algorithm).
 
 SCEDA requires a 16 bytes long key and a randomly generated non necessarily secret initialization vector (those two data are also needed while decrypting).
@@ -11,7 +10,7 @@ If, for some reason, some part of the message changes during transport, it will 
 
 In order to work, SCEDA needs a cryptographic hash function, so ScedaDigest is used.
 
-## SCEDA
+# SCEDA
 **SCEDA** (SmallChat Encryption-Decryption Algorithm) is the encryption algorithm designed by Valentino Giudice to be used in SmallChat.
 
 SmallChat uses a 16 bytes long key and works on 16 bytes long blocks. It also uses a 8 bytes long initialization vector, which doesn't have to be a secret, but must be provided and shoud
@@ -156,7 +155,7 @@ Here is a C implementation of SCEDA:
 	}
 
 
-## ScedaDigest
+# ScedaDigest
 **ScedaDigest** is the hashing function designed by Valentino Giudice to be used in SCEDA. Its result is 16 bytes long.
 
 Other implementations of SCEDA were based on MD5 algorithm.
