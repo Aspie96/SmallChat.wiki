@@ -198,4 +198,4 @@ On 7th July 2015 Valentino Giudice sent this application to IANA for a port numb
 > Also, unlike other protocols, SmallChat allows an undetermined number
 > of hosts to communicate with each other.]
 
-The request has been officially approved on 18th August 2015 and SmallChat was assigned the 4412 UDP port and the service name *smallchat*.
+The request has been officially approved on 18th August 2015 and SmallChat was assigned the **4412 UDP port** and the service name *smallchat*.
