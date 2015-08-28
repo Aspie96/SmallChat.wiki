@@ -19,7 +19,7 @@ One must send IANA a request using a web form and all requests are then reviewed
 
 The request might or might not be approved using three processes, called *IETF Review*, *IESG Approval* and *Expert Review*.
 
-A list of all registered ports is available [RFC 6335](http://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.txt).
+A list of all registered ports is available [here](http://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.txt).
 
 # SmallChat registration
 On 7th July 2015 Valentino Giudice sent this application to IANA for a port number and service name (some information may no longer be true):
