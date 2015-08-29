@@ -4,9 +4,9 @@ SmallChat was born in 2015: Samuele and Valentino were classmates at [IIS G. Val
 
 The school proxy blocked a lot of traffic, including Gmail chat, so Samuele had the idea to create a chat suitable to be used in the class without being blocked and, on Pi Day (3rd April), it proposed it to Valentino.
 
-They started brainstorming and Samuele concluded the chat could not have been a console application. He also thought a server was needed.
+They started brainstorming and Samuele concluded the chat could not have been a console application.
 
-On 26th June Valentino sent an e-mail to Samuele; as an attachment, **TrivialChat**, a C# peer to peer chat. The interface was console and, of course, no server was needed.
+On 26th June Valentino sent an e-mail to Samuele; as an attachment, **TrivialChat**, a C# peer to peer chat. The interface was console.
 
 Messages were encrypted using 3-DES and each separate communication needed a different port.
 
