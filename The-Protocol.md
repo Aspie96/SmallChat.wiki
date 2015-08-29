@@ -73,7 +73,7 @@ When wanting to communicate, host A can send a message PDU. When host A receives
 
 If host A receives a PDU or a message it is not able to decrypt or understand, it must send a BAD notification to the sender of such PDU, until it reaches a maximum of for BAD notifications per ten minutes (this is intended to avoid congestion when two hosts are using different encryption keys: without this idea they would keep sending bigger and bigger BAD notifications).
 
-If host A receives a broken PDU, but it can't send a BAD notifications, it simply discards it.
+If host A receives a broken PDU, but it can't send a BAD notification, it simply discards it.
 
 When host A receives a Leave PDU, it removes the sender from its list of other hosts and it sends no reply.
 
