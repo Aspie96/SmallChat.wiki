@@ -75,6 +75,8 @@ If host A receives a PDU or a message it is not able to decrypt or understand, i
 
 If host A receives a broken PDU, but it can't send a BAD notification, it simply discards it.
 
+When host A receives a Hello PDU it adds (or update) data about the senders in its list and it replies with a Welcome PDU. If it detects a nickname conflict (another host is using the same nicknake) it replies with a CNF notification and it also sends a CNF notification to the hother host with the same nicnkame.
+
 When host A receives a Leave PDU, it removes the sender from its list of other hosts and it sends no reply.
 
 When host A wants to leave the conversation, it sends a Leave PDU.
